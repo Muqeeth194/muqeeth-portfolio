@@ -23,19 +23,20 @@ const Hero = () => {
       onMouseMove={onMouseMove}
       className="relative overflow-hidden group"
     >
-      <div className="container mx-auto px-4 py-20 md:py-28">
+      <div className="container mx-auto px-4 py-20 md:py-16">
         <div className="grid items-center gap-10 md:grid-cols-2">
           <div className="animate-enter max-w-3xl">
             <h1 className="font-display text-4xl md:text-5xl font-bold tracking-tight mb-4">
               <Typewriter
-                text="Building reliable web experiences."
+                text="Building reliable AI systems."
                 speed={40}
               />
             </h1>
             <p className="text-lg md:text-xl text-muted-foreground mb-8">
-              I'm Muqeeth Mohammad, a Full Stack AI Engineer specializing in
-              LangChain, RAG pipelines, and agentic workflows, with 6+ years
-              building scalable applications using React, Node.js, and Next.js.
+              I'm Muqeeth Mohammad, an AI Engineer with over 7 years of
+              experience. I build agentic workflows, RAG pipelines and LLM
+              evaluation systems, backed by a full-stack foundation in React,
+              Node.js and Next.js.
             </p>
             <div className="flex flex-wrap gap-3">
               <Button
@@ -54,7 +55,7 @@ const Hero = () => {
                 size="xl"
                 className="hover-scale btn-glow"
               >
-                <a href="mailto:muqeeth44@gmail.com">
+                <a href="mailto:muqeethmohammad44@gmail.com">
                   <Mail className="mr-2" /> Contact Me
                 </a>
               </Button>
@@ -65,7 +66,7 @@ const Hero = () => {
                 className="hover-scale btn-glow"
               >
                 <a
-                  href="/muqeeth-portfolio/Muqeeth_Mohammad_Resume.pdf"
+                  href="/muqeeth-portfolio/Muqeeth_Mohammad_resume.pdf"
                   target="_blank"
                   rel="noopener"
                 >

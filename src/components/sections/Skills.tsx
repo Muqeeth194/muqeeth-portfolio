@@ -6,8 +6,8 @@ type SkillsProps = {
 
 const Skills = ({ compact = false }: SkillsProps) => {
   return (
-    <section className={compact ? "" : "container mx-auto px-4 py-8"}>
-      <header className="mb-4">
+    <section className={compact ? "" : "container mx-auto px-4 py-12"}>
+      <header className="mb-6">
         <h2 className="text-2xl font-semibold">Skills</h2>
       </header>
 
@@ -15,13 +15,13 @@ const Skills = ({ compact = false }: SkillsProps) => {
         {skillCategories.map((category, i) => (
           <div
             key={category.label}
-            className="flex flex-wrap items-start gap-3 px-5 py-3.5"
+            className="flex flex-col gap-2 px-5 py-3.5"
             style={{ animationDelay: `${i * 60}ms` }}
           >
-            <span className="w-44 shrink-0 text-[16px] font-mono font-medium text-muted-foreground uppercase tracking-wider pt-0.5">
+            <span className="text-[16px] font-mono font-medium text-muted-foreground uppercase tracking-wider">
               {category.label}
             </span>
-            <div className="flex flex-wrap gap-1.5">
+            <div className="flex flex-wrap gap-2">
               {category.skills.map((skill) => (
                 <span
                   key={skill}

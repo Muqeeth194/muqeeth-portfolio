@@ -15,7 +15,7 @@ const SiteFooter = () => {
         </nav>
         <div className="flex items-center gap-4">
           <a
-            href="mailto:muqeeth44@gmail.com"
+            href="mailto:muqeethmohammad44@gmail.com"
             className="story-link inline-flex items-center gap-1"
             aria-label="Email Muqeeth"
           >

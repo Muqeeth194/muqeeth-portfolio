@@ -10,10 +10,10 @@ const Index = () => {
   return (
     <main>
       <Helmet>
-        <title>Muqeeth Mohammad — Software Development Engineer</title>
+        <title>Muqeeth Mohammad — AI Engineer</title>
         <meta
           name="description"
-          content="Software Development Engineer with 6+ years of experience building scalable full-stack applications, distributed systems, and AI-powered backends. Specialized in LLM integration, RAG pipelines, and agentic workflows."
+          content="AI Engineer with over 7 years of experience building agentic workflows, RAG pipelines, and LLM evaluation systems, backed by a full-stack foundation in React, Node.js, and Next.js."
         />
         <link rel="canonical" href="/" />
         <script type="application/ld+json">
@@ -21,9 +21,9 @@ const Index = () => {
             "@context": "#",
             "@type": "Person",
             name: "Muqeeth Mohammad",
-            jobTitle: "Software Development Engineer",
+            jobTitle: "AI Engineer",
             url: "/",
-            email: "muqeeth44@gmail.com",
+            email: "muqeethmohammad44@gmail.com",
             sameAs: [
               "https://github.com/muqeeth194",
               "https://linkedin.com/in/muqeethahmed",
@@ -72,9 +72,9 @@ const Index = () => {
         </script>
       </Helmet>
       <Hero />
-      <Skills />
       <Experience />
       <FeaturedProjects />
+      <Skills />
       <section className="container mx-auto px-4 py-12">
         <header className="mb-6">
           <h2 className="text-2xl font-semibold">Latest Articles</h2>

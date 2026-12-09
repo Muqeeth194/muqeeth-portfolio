@@ -10,22 +10,31 @@ const Experience = ({ compact = false }: ExperienceProps) => {
     | { kind: "summary"; desc: string }
   > = [
     {
-      year: "02/2023 - 12/2024",
-      title: "Senior Software Development Engineer",
-      desc: "Led AI/ML integrations, distributed systems, and cross-functional delivery.",
+      year: "04/2026 - Present",
+      title: "AI Engineer @ Prozech",
+      desc: "Building LLM-powered support assistants and high-precision RAG platforms.",
     },
     {
       kind: "summary",
-      desc: "Engineered RAG pipelines with LangChain/LangGraph and step-back prompting, reducing data retrieval time by 40%. Deployed distributed microservices across 8+ AWS ECS services with ALB/VPC, improving scalability by 60%. Built LLM evaluation frameworks in CI/CD on AWS CodePipeline, cutting validation time by 50% and enabling continuous delivery. Reduced MTTR by 45% and achieved 99.95% uptime via CloudWatch observability and structured incident response. Architected end-to-end API security with OAuth 2.0, JWT, IAM scoping, and AWS Secrets Manager. Mentored 4 engineers and led design reviews, establishing PR and architectural standards org-wide.",
+      desc: "Architected an LLM support assistant using Azure AI Foundry and LangGraph, cutting ticket resolution time by 35%. Developed a high-precision hybrid-search RAG platform that accelerated product knowledge retrieval for sales teams by 60%. Streamlined AI development by building a custom MCP server, replacing fragmented integrations and reducing feature build time by 66%. Currently deploying FastAPI services on Kubernetes with advanced observability via OpenTelemetry and Langfuse, serving 120,000+ monthly requests.",
     },
     {
-      year: "09/2018 - 02/2023",
-      title: "Software Development Engineer",
-      desc: "Built scalable full-stack systems handling thousands of concurrent users.",
+      year: "09/2022 - 12/2024",
+      title: "AI Engineer @ Accenture",
+      desc: "Focused on multi-agent orchestration, RAG optimization, and AI observability.",
     },
     {
       kind: "summary",
-      desc: "Deployed full-stack apps using Next.js (SSR/SSG), Node.js microservices, and Docker on AWS EC2/S3, sustaining 2,000+ concurrent users at 99.9% uptime. Designed event-driven architecture with Kafka and BullMQ handling 5,000+ messages/hour, cutting latency by 30%. Achieved 50% reduction in API response time through ElastiCache, MongoDB sharding/indexing, and API contract design. Improved Lighthouse scores by 40% and reduced time-to-interactive by 2.5s via code splitting, lazy loading, and SSG. Established Jest/Supertest testing practices achieving 80%+ coverage and reducing production bug rate by 35%.",
+      desc: "Designed multi-query RAG assistants on AWS Bedrock that improved retrieval times by 40%. Optimized inference costs by 60% through smart model routing and context compression. Built a robust LLM evaluation harness with a 600-question golden dataset, significantly reducing unsupported model responses. Orchestrated the deployment of 8+ microservices with LangSmith tracing to maintain 99.95% uptime and scaled semantic document-search platforms handling millions of records daily.",
+    },
+    {
+      year: "09/2018 - 08/2022",
+      title: "Software Development Engineer @ Accenture",
+      desc: "Built scalable full-stack applications and high-performance event-driven systems.",
+    },
+    {
+      kind: "summary",
+      desc: "Engineered full-stack applications with React and Next.js, supporting 2,000+ concurrent users with 99.9% uptime. Architected real-time event streaming pipelines using Kafka and BullMQ that processed 5,000+ messages hourly. Improved API responsiveness by 50% via intelligent caching and database sharding, while implementing comprehensive test frameworks that achieved 80%+ coverage and slashed production defects.",
     },
   ];
 
@@ -34,7 +43,7 @@ const Experience = ({ compact = false }: ExperienceProps) => {
       <header className="mb-6">
         <h2 className="text-2xl font-semibold">Work Experience</h2>
         <p className="text-muted-foreground mt-1">
-          Accenture — Full‑stack Engineering (2018–2024)
+          Prozech & Accenture — AI & Full‑stack Engineering (2018–Present)
         </p>
       </header>
 
